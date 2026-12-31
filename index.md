@@ -8,4 +8,4 @@ Questions, feedback, or found a typo in a card? Email dmccoydesign@outlook.com a
 
 ## Privacy
 
-Father and Son Cards collects no personal information. Read the full [privacy policy](https://dmccoys.github.io/fathersoncards/privacy).
+Father and Son Cards collects no personal information. Read the full [privacy policy](https://dmccoys.github.io/fathersoncards/privacy.html).
