@@ -1,4 +1,8 @@
-# title: Privacy Policy
+---
+title: Privacy Policy
+---
+
+# Privacy Policy for Father and Son Cards
 
 Effective December 31, 2026
 
