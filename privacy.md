@@ -1,4 +1,4 @@
-title: Privacy Policy
+# title: Privacy Policy
 
 Effective December 31, 2026
 
