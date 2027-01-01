@@ -6,7 +6,7 @@ title: Privacy Policy
 
 Effective December 31, 2026
 
-Father and Son Cards is published by David McCoy. This policy explains how the app handles your information.
+Father & Son Conversations is published by David McCoy. This policy explains how the app handles your information.
 
 ## Information we collect
 
