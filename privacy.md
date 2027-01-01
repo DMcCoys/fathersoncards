@@ -2,7 +2,7 @@
 title: Privacy Policy
 ---
 
-# Privacy Policy for Father and Son Cards
+# Privacy Policy for Father and Son Conversation Cards
 
 Effective December 31, 2026
 
